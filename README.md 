@@ -1,0 +1,57 @@
+# Tiny AI Chatbot
+
+## Goal
+This is a tiny AI-powered Q&A bot. The purpose of this project is to learn how to integrate AI APIs into a simple application and create a chatbot that can answer user questions in real time.
+
+## Setup Instructions
+1. **Install Python 3.11** (or latest version)
+2. **Install required libraries**:
+   ```bash
+   pip install openai
+   pip install streamlit
+
+Clone this repo:
+git clone https://github.com/yourusername/tiny-ai-chatbot.git
+
+
+Run the command-line version:
+python3 chatbot.py
+
+Run the optional UI version (Streamlit):
+streamlit run chatbot_ui.py
+
+
+How it Works
+
+The user types a question in the command-line interface or Streamlit UI.
+
+The app sends this question to the OpenAI API.
+
+The API returns an answer.
+
+The answer is displayed to the user.
+
+All questions and answers are stored in a session history. In the CLI version, the history is saved to chat_log.txt.
+
+Note: If the OpenAI API key has no remaining quota or an error occurs, the bot will return a placeholder response. This ensures the chatbot always responds, even if the API cannot be reached.
+
+
+Challenges & Learnings
+
+Learned how to integrate OpenAI API into a Python application.
+
+Handled API errors and quota limits by adding a fallback response.
+
+Built a simple Streamlit UI for an interactive web interface.
+
+Learned session handling and logging in a chatbot workflow.
+
+Learned about the new OpenAI Python API (v1+ and v2 syntax).
+
+Stretch Goals / Extras
+
+Streamlit UI for a web interface.
+
+Chat history stored in memory and saved to file.
+
+Error handling for API failures or quota exceeded.
